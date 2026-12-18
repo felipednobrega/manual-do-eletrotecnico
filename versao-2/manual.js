@@ -3,6 +3,7 @@
   const image = dialog.querySelector('img');
   const scrollArea = dialog.querySelector('.image-scroll');
   const zoomButton = dialog.querySelector('.image-zoom');
+  const imageStatus = dialog.querySelector('.image-status');
   let previousFocus;
 
   function resetZoom() {
@@ -17,11 +18,18 @@
     if (!trigger) return;
     previousFocus = trigger;
     const thumbnail = trigger.querySelector('img');
+    imageStatus.hidden = false;
+    imageStatus.textContent = 'Carregando imagem…';
     image.src = trigger.dataset.image;
     image.alt = thumbnail.alt || trigger.dataset.title;
     dialog.querySelector('#image-title').textContent = trigger.dataset.title;
     resetZoom();
     dialog.showModal();
+  });
+
+  image.addEventListener('load', () => { imageStatus.hidden = true; });
+  image.addEventListener('error', () => {
+    imageStatus.textContent = 'A imagem não carregou. Feche e abra novamente para tentar outra vez.';
   });
 
   dialog.querySelector('.dialog-close').addEventListener('click', () => dialog.close());
