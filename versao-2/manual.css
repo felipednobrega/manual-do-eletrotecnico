@@ -1,0 +1,88 @@
+/* Ajustes do Manual do Eletrotécnico sobre o modelo autorizado. */
+html{scroll-padding-top:20px}
+button{font:inherit}
+button:focus-visible,a:focus-visible,[tabindex]:focus-visible{outline:3px solid #f5984b;outline-offset:5px}
+.apertura figure{aspect-ratio:4/3}
+.apertura img{border-radius:10px}
+.pasos .wrap{gap:16px}
+.pasos b{font-size:18px}
+.manual-slide button,.bonus-cover button{display:block;width:100%;border:0;background:transparent;padding:0;cursor:zoom-in}
+.manual-slide img{background:#fff}
+.manual-slide figcaption{font-size:15px}
+.category-grid article{padding:0;min-height:0}
+.category-grid article:after{display:none}
+.category-photo{display:block;width:100%;height:auto}
+.duvidas-manual{background:#f6f3eb;color:#181613}
+.duvidas-manual .eyebrow{color:#a7450a}
+.duvidas-manual h2 em{color:#b44b10}
+.duvidas-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;max-width:990px;margin:auto}
+.duvidas-grid article{padding:22px;border:1px solid #d8d2c7;background:#fffcf5}
+.duvidas-grid article:last-child{grid-column:1/-1}
+.duvidas-grid h3{font:700 18px/1.4 Inter,Arial,sans-serif}
+.duvidas-grid p{color:#5d554a;font-size:15px;line-height:1.6;margin:9px 0}
+.duvidas-grid span{font-size:13px;color:#9b3e0d;font-weight:600}
+.reviews{border-top:1px solid #dfd7cb}
+.reviews-list{display:grid;grid-template-columns:1fr 1fr;gap:0 36px}
+.section .review-card{display:grid;grid-template-columns:70px minmax(0,1fr);gap:18px;padding:24px 0}
+.review-photo{margin:0}
+.review-photo img{border-radius:50%;width:64px;height:64px;object-fit:cover}
+.review-photo figcaption{font-size:13px;line-height:1.4}
+.review-copy{padding-top:0}
+.review-copy p{font-size:16px;line-height:1.65}
+.bonus-cover button{border-radius:5px;overflow:hidden}
+.bonus-cover img{max-height:175px}
+.bonus-price strong{font-size:30px}
+.bonus-total>strong{font:700 19px/1.45 Inter,Arial,sans-serif}
+.offer-price .price{font-family:Barlow,Arial,sans-serif;font-weight:800;font-size:clamp(75px,7.5vw,108px)}
+.offer-content .offer-bonuses h4{line-height:1.5}
+.desconto{align-self:center;color:#ffb77d;font-size:14px;border:1px solid #875024;border-radius:20px;padding:5px 12px}
+.garantia{display:flex;align-items:center;justify-content:center;gap:10px;margin:28px auto 0;color:#c3b8aa}
+.garantia strong{font:800 27px/1.1 Barlow,Arial,sans-serif;color:#ff9f62}
+.garantia span{font-size:13px;max-width:120px;text-align:left;line-height:1.45}
+.offer-price .buy-button:disabled{animation:none;cursor:default}
+.offer-product .offer-mockup{max-width:380px}
+.offer-mockup img{border-radius:8px}
+.image-dialog{width:min(1120px,94vw);max-height:94dvh;padding:16px;border:1px solid #66503c;background:#161513;color:#f6f0e7;border-radius:12px;overflow:hidden;margin:auto}
+.image-dialog::backdrop{background:#000d}
+.dialog-top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px}
+.dialog-top p{font-size:15px;line-height:1.5}
+.dialog-close,.image-zoom{border:1px solid #746451;border-radius:6px;background:#26221c;color:#ffbd8a;min-height:44px;padding:9px 14px;cursor:pointer;font-size:14px;flex:none}
+.image-scroll{overflow:auto;max-height:calc(94dvh - 150px);background:#28231c;border-radius:5px}
+.image-scroll img{display:block;width:auto;max-width:100%;height:auto;max-height:calc(94dvh - 150px);object-fit:contain;margin:auto}
+.image-scroll.is-zoomed img{width:1100px;max-width:none;max-height:none}
+.image-zoom{display:block;margin:12px auto 0}
+@media(max-width:950px){.pasos b{font-size:16px}}
+@media(max-width:760px){
+  .pasos b{font-size:15px}
+  .pasos .wrap{gap:14px 10px}
+  .titular h1{font-size:clamp(34px,9.6vw,50px)}
+  .apertura figure{max-width:440px}
+  .duvidas-grid{grid-template-columns:1fr}
+  .duvidas-grid article{padding:20px}
+  .duvidas-grid h3{font-size:17px}
+  .reviews-list{grid-template-columns:1fr;max-width:600px}
+  .section .review-card{grid-template-columns:64px minmax(0,1fr);gap:17px}
+  .review-photo img{width:58px;height:58px}
+  .bonus-grid article{grid-template-columns:85px minmax(0,1fr)}
+  .bonus-price strong{font-size:26px}
+  .section .bonus-copy h3{font-size:19px}
+  .bonus-grid p{font-size:15px}
+  .offer-price .price{font-size:90px}
+  .image-dialog{padding:12px}
+  .dialog-top{align-items:start}
+}
+@media(max-width:365px){
+  .wrap{width:calc(100% - 32px)}
+  .pasos b{font-size:14px}
+  .pasos span{display:block;margin:4px 0 0}
+  .para-ti p{font-size:16px}
+  .para-ti li{padding:16px 13px;gap:10px}
+  .bonus-grid article{grid-template-columns:65px minmax(0,1fr);padding:15px;gap:12px}
+  .bonus-grid p{font-size:14px}
+  .section .bonus-copy h3{font-size:17px}
+  .offer-price .price{font-size:78px}
+  .offer-bonuses li{font-size:14px}
+  .dialog-top p{font-size:13px}
+  .dialog-close{padding:9px 11px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
